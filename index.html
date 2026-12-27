@@ -2,260 +2,977 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Krishan Pratap Singh • Technical Support Specialist & Generative AI Prompt Designer</title>
-  <meta name="description" content="Portfolio website of Krishan Pratap Singh — AI Engineer, Prompt Specialist, and Web Designer. GST software expert, IT ops, and automation enthusiast."/>
-  <meta name="theme-color" content="#111827" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Krishan Pratap Singh | Senior Technical Support Specialist & AI Automation</title>
+  <meta name="description" content="Portfolio of Krishan Pratap Singh — Senior Technical Support Specialist, GST Software Expert, IT Operations Lead, and Generative AI Prompt Designer." />
+  <meta name="theme-color" content="#090d16" />
 
   <!-- Fonts -->
-  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&family=Lato:wght@300;400;700&display=swap" rel="stylesheet" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
 
   <style>
-    :root{
-      --bg:#0b1220;
-      --card:#111827;
-      --ink:#e5e7eb;
-      --muted:#9ca3af;
-      --brand:#7c3aed;
-      --accent:#22d3ee;
-      --ring:#a78bfa;
-      --success:#10b981;
-      --rose:#ff5e9c;
+    :root {
+      --bg: #090d16;
+      --bg-elevated: #0f1626;
+      --card: rgba(17, 24, 39, 0.72);
+      --card-hover: rgba(23, 33, 54, 0.9);
+      --border: rgba(148, 163, 184, 0.14);
+      --border-hover: rgba(99, 102, 241, 0.45);
+      --ink: #f1f5f9;
+      --ink-secondary: #cbd5e1;
+      --muted: #94a3b8;
+      --brand: #6366f1;
+      --accent: #22d3ee;
+      --success: #10b981;
+      --radius: 16px;
+      --max-w: 1120px;
     }
-    *{box-sizing:border-box}
-    html,body{margin:0;padding:0;background:radial-gradient(1200px 600px at 10% -10%, rgba(124,58,237,.20), transparent), radial-gradient(900px 500px at 110% 10%, rgba(34,211,238,.18), transparent), var(--bg); color:var(--ink);font-family:Lato, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;scroll-behavior:smooth}
-    a{color:var(--accent);text-decoration:none}
-    a:hover{text-decoration:underline}
-    h1,h2,h3{font-family:Montserrat, Lato, sans-serif;margin:0 0 .5rem}
-    h1{font-size:clamp(32px,4vw,56px);letter-spacing:.5px}
-    h2{font-size:clamp(24px,2.5vw,32px)}
-    p{line-height:1.7;color:var(--ink)}
-    .container{max-width:1100px;margin:0 auto;padding:24px}
-    header.nav{position:sticky;top:0;z-index:40;background:rgba(11,18,32,.6);backdrop-filter: blur(10px);border-bottom:1px solid rgba(231,229,255,.06)}
-    .nav-inner{display:flex;align-items:center;justify-content:space-between;gap:16px}
-    .brand{display:flex;align-items:center;gap:12px;font-weight:800;font-family:Montserrat}
-    .brand .dot{width:10px;height:10px;border-radius:50%;background:linear-gradient(45deg,var(--brand),var(--accent))}
-    .links a{margin:0 10px;color:var(--ink);opacity:.9}
-    .links a:hover{opacity:1;color:#fff}
-    .cta{display:inline-flex;align-items:center;gap:10px;padding:10px 14px;border-radius:12px;background:linear-gradient(135deg,var(--brand),var(--accent));color:#051018;font-weight:700}
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      background-color: var(--bg);
+      background-image:
+        radial-gradient(900px 500px at 10% -5%, rgba(99, 102, 241, 0.16), transparent 60%),
+        radial-gradient(800px 480px at 95% 10%, rgba(34, 211, 238, 0.12), transparent 60%),
+        radial-gradient(rgba(148, 163, 184, 0.08) 1px, transparent 1px);
+      background-size: 100% 100%, 100% 100%, 28px 28px;
+      color: var(--ink);
+      font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+      transition: color 0.2s ease, opacity 0.2s ease;
+    }
+
+    a:hover {
+      color: #67e8f9;
+    }
+
+    .container {
+      max-width: var(--max-w);
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* Navigation */
+    header.nav {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(9, 13, 22, 0.8);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 70px;
+      gap: 16px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 800;
+      font-size: 15px;
+      letter-spacing: 0.04em;
+      color: var(--ink);
+    }
+
+    .brand-mark {
+      width: 30px;
+      height: 30px;
+      border-radius: 8px;
+      background: linear-gradient(135deg, var(--brand), var(--accent));
+      display: grid;
+      place-items: center;
+      color: #06101c;
+      font-weight: 800;
+      font-size: 13px;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+    }
+
+    .nav-links a {
+      color: var(--ink-secondary);
+      font-size: 14px;
+      font-weight: 500;
+    }
+
+    .nav-links a:hover {
+      color: var(--ink);
+    }
+
+    .menu-toggle {
+      display: none;
+      background: transparent;
+      border: 1px solid var(--border);
+      color: var(--ink);
+      border-radius: 10px;
+      padding: 8px 10px;
+      cursor: pointer;
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 11px 20px;
+      border-radius: 10px;
+      font-size: 14px;
+      font-weight: 600;
+      cursor: pointer;
+      border: 1px solid transparent;
+      transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease, background 0.18s ease;
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, var(--brand), var(--accent));
+      color: #06101c;
+      box-shadow: 0 6px 20px rgba(99, 102, 241, 0.28);
+    }
+
+    .btn-primary:hover {
+      color: #06101c;
+      transform: translateY(-2px);
+      box-shadow: 0 10px 26px rgba(34, 211, 238, 0.32);
+    }
+
+    .btn-outline {
+      background: rgba(255, 255, 255, 0.03);
+      border-color: var(--border);
+      color: var(--ink);
+    }
+
+    .btn-outline:hover {
+      color: var(--ink);
+      border-color: var(--border-hover);
+      background: rgba(99, 102, 241, 0.08);
+      transform: translateY(-2px);
+    }
+
+    .btn-sm {
+      padding: 8px 16px;
+      font-size: 13px;
+    }
 
     /* Hero */
-    .hero{display:grid;grid-template-columns:1.2fr .8fr;gap:28px;align-items:center;padding:56px 24px}
-    .tag{display:inline-flex;gap:8px;align-items:center;padding:6px 10px;border-radius:999px;background:rgba(167,139,250,.15);border:1px solid rgba(167,139,250,.3);color:#e9d5ff;font-weight:700;font-size:12px;text-transform:uppercase;letter-spacing:.08em}
-    .headline{margin-top:12px}
-    .sub{color:var(--muted);max-width:60ch}
+    .hero {
+      padding: 84px 0 64px;
+    }
 
-    .avatar-wrap{justify-self:center;position:relative}
-    .avatar{width:min(280px,46vw);aspect-ratio:1/1;border-radius:50%;object-fit:cover;border:4px solid rgba(255,255,255,.06);box-shadow:0 10px 40px rgba(124,58,237,.35)}
-    .ring{position:absolute;inset:-8px;border-radius:50%;background:conic-gradient(from 90deg,var(--brand),var(--accent),var(--brand));filter:blur(14px);opacity:.45;z-index:-1}
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.25fr 0.75fr;
+      gap: 48px;
+      align-items: center;
+    }
+
+    .status-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: rgba(99, 102, 241, 0.12);
+      border: 1px solid rgba(99, 102, 241, 0.3);
+      color: #c7d2fe;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 12px;
+      font-weight: 500;
+      margin-bottom: 20px;
+    }
+
+    .status-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--success);
+      box-shadow: 0 0 0 4px rgba(16, 185, 129, 0.2);
+    }
+
+    h1 {
+      font-size: clamp(36px, 5vw, 54px);
+      font-weight: 800;
+      line-height: 1.12;
+      letter-spacing: -0.025em;
+      margin: 0 0 12px;
+    }
+
+    .role-subtitle {
+      font-size: clamp(18px, 2.2vw, 22px);
+      font-weight: 600;
+      background: linear-gradient(90deg, #a5b4fc, var(--accent));
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      margin: 0 0 18px;
+    }
+
+    .hero-desc {
+      color: var(--ink-secondary);
+      font-size: 16px;
+      max-width: 58ch;
+      margin: 0 0 26px;
+    }
+
+    .meta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 28px;
+    }
+
+    .meta-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 7px 12px;
+      border-radius: 999px;
+      font-size: 13px;
+      color: var(--ink-secondary);
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid var(--border);
+    }
+
+    a.meta-pill:hover {
+      border-color: var(--border-hover);
+      color: var(--ink);
+      background: rgba(99, 102, 241, 0.08);
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .avatar-wrap {
+      justify-self: center;
+      position: relative;
+    }
+
+    .avatar-glow {
+      position: absolute;
+      inset: -12px;
+      border-radius: 50%;
+      background: conic-gradient(from 120deg, var(--brand), var(--accent), var(--brand));
+      filter: blur(24px);
+      opacity: 0.35;
+      z-index: -1;
+    }
+
+    .avatar {
+      width: min(300px, 65vw);
+      aspect-ratio: 1 / 1;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 3px solid rgba(255, 255, 255, 0.12);
+      background: var(--bg-elevated);
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
+      display: block;
+    }
+
+    /* Stats Strip */
+    .stats {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 16px;
+      margin-top: 56px;
+    }
+
+    .stat-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 18px 20px;
+    }
+
+    .stat-value {
+      font-size: 24px;
+      font-weight: 800;
+      color: var(--ink);
+      letter-spacing: -0.02em;
+    }
+
+    .stat-label {
+      font-size: 13px;
+      color: var(--muted);
+      margin-top: 2px;
+    }
 
     /* Sections */
-    section{padding:48px 24px;border-top:1px solid rgba(231,229,255,.06)}
-    .grid{display:grid;grid-template-columns:repeat(12,1fr);gap:22px}
-    .left{grid-column:span 5}
-    .right{grid-column:span 7}
-    .card{background:var(--card);border:1px solid rgba(231,229,255,.06);border-radius:20px;padding:20px}
-    .chips{display:flex;flex-wrap:wrap;gap:10px}
-    .chip{padding:6px 10px;border-radius:999px;border:1px solid rgba(255,255,255,.1);background:rgba(255,255,255,.03)}
+    section.block {
+      padding: 72px 0;
+      border-top: 1px solid var(--border);
+    }
 
-    .timeline{display:flex;flex-direction:column;gap:16px}
-    .item{padding:16px;border-radius:16px;border:1px solid rgba(231,229,255,.06);background:rgba(255,255,255,.02)}
-    .item h3{font-size:18px}
-    .item small{color:var(--muted)}
-    ul{padding-left:18px;margin:10px 0}
-    li{margin:6px 0}
+    .section-grid {
+      display: grid;
+      grid-template-columns: 320px 1fr;
+      gap: 40px;
+      align-items: start;
+    }
 
-    .split{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+    .section-kicker {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: var(--accent);
+      margin-bottom: 8px;
+      display: block;
+    }
+
+    h2 {
+      font-size: clamp(24px, 3vw, 30px);
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      margin: 0 0 10px;
+    }
+
+    .section-lead {
+      color: var(--muted);
+      font-size: 14px;
+      margin: 0;
+    }
+
+    /* Cards */
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 26px;
+      backdrop-filter: blur(8px);
+      transition: border-color 0.2s ease, background 0.2s ease;
+    }
+
+    .card:hover {
+      border-color: var(--border-hover);
+      background: var(--card-hover);
+    }
+
+    .card h3 {
+      font-size: 17px;
+      font-weight: 700;
+      margin: 0 0 10px;
+      color: var(--ink);
+    }
+
+    .card p {
+      margin: 0;
+      color: var(--ink-secondary);
+    }
+
+    /* Experience Timeline */
+    .timeline {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+      padding-left: 22px;
+      border-left: 1px solid rgba(99, 102, 241, 0.35);
+    }
+
+    .timeline-item {
+      position: relative;
+    }
+
+    .timeline-item::before {
+      content: "";
+      position: absolute;
+      left: -28px;
+      top: 28px;
+      width: 11px;
+      height: 11px;
+      border-radius: 50%;
+      background: var(--accent);
+      border: 2px solid var(--bg);
+      box-shadow: 0 0 0 4px rgba(34, 211, 238, 0.15);
+    }
+
+    .exp-header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 8px;
+      margin-bottom: 6px;
+    }
+
+    .exp-role {
+      font-size: 18px;
+      font-weight: 700;
+      color: var(--ink);
+      margin: 0;
+    }
+
+    .exp-date {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 12px;
+      color: var(--accent);
+      background: rgba(34, 211, 238, 0.1);
+      padding: 4px 10px;
+      border-radius: 999px;
+    }
+
+    .exp-org {
+      font-size: 14px;
+      color: var(--muted);
+      margin-bottom: 14px;
+    }
+
+    .exp-list {
+      margin: 0;
+      padding-left: 18px;
+      color: var(--ink-secondary);
+      font-size: 14.5px;
+    }
+
+    .exp-list li {
+      margin-bottom: 8px;
+    }
+
+    .exp-list li:last-child {
+      margin-bottom: 0;
+    }
+
+    /* Skills */
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 18px;
+    }
+
+    .tag-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 12px;
+    }
+
+    .skill-tag {
+      font-size: 13px;
+      font-weight: 500;
+      padding: 6px 12px;
+      border-radius: 8px;
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid var(--border);
+      color: var(--ink-secondary);
+    }
+
+    /* Education */
+    .edu-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 18px;
+    }
+
+    .edu-list {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .edu-list li strong {
+      display: block;
+      color: var(--ink);
+      font-size: 15px;
+    }
+
+    .edu-list li span {
+      font-size: 13.5px;
+      color: var(--muted);
+    }
+
+    /* Contact */
+    .contact-card {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .contact-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      align-items: center;
+    }
+
+    .copy-feedback {
+      font-size: 13px;
+      color: var(--success);
+      opacity: 0;
+      transition: opacity 0.2s ease;
+    }
+
+    .copy-feedback.show {
+      opacity: 1;
+    }
 
     /* Footer */
-    footer{padding:40px 24px;border-top:1px solid rgba(231,229,255,.06);color:var(--muted);text-align:center}
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 32px 0;
+      color: var(--muted);
+      font-size: 13.5px;
+    }
 
-    /* Rose petals */
-    .petal{position:fixed;top:-40px;left:0;width:12px;height:16px;background:radial-gradient(60% 70% at 50% 40%, #ff8fb3, #ff4d88);border-radius:20px 20px 20px 0;opacity:.9;transform:rotate(0deg);pointer-events:none;z-index:10;filter:drop-shadow(0 6px 6px rgba(255,77,136,.35))}
-    @keyframes fall { to { transform: translateY(110vh) rotate(360deg); opacity:.95; } }
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
+
+    /* Scroll Reveal */
+    .reveal {
+      opacity: 0;
+      transform: translateY(16px);
+      transition: opacity 0.55s ease, transform 0.55s ease;
+    }
+
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .reveal {
+        opacity: 1;
+        transform: none;
+        transition: none;
+      }
+    }
 
     /* Responsive */
-    @media (max-width:900px){
-      .hero{grid-template-columns:1fr;gap:18px}
-      .left,.right{grid-column:span 12}
-      .avatar{width:220px}
-      .grid{grid-template-columns:repeat(6,1fr)}
-      .left{grid-column:span 6}
-      .right{grid-column:span 6}
-      .split{grid-template-columns:1fr}
+    @media (max-width: 960px) {
+      .hero-grid {
+        grid-template-columns: 1fr;
+        text-align: left;
+      }
+
+      .avatar-wrap {
+        order: -1;
+        justify-self: start;
+      }
+
+      .avatar {
+        width: 180px;
+      }
+
+      .stats {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .section-grid {
+        grid-template-columns: 1fr;
+        gap: 24px;
+      }
+    }
+
+    @media (max-width: 680px) {
+      .menu-toggle {
+        display: inline-flex;
+      }
+
+      .nav-links {
+        display: none;
+        position: absolute;
+        top: 70px;
+        left: 0;
+        right: 0;
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 20px 24px;
+        background: rgba(9, 13, 22, 0.96);
+        border-bottom: 1px solid var(--border);
+        gap: 16px;
+      }
+
+      .nav-links.open {
+        display: flex;
+      }
+
+      .skills-grid,
+      .edu-grid,
+      .stats {
+        grid-template-columns: 1fr;
+      }
+
+      .hero {
+        padding: 48px 0 40px;
+      }
     }
   </style>
 </head>
 <body>
+
   <header class="nav">
     <div class="container nav-inner">
-      <div class="brand"><span class="dot"></span> <span>KRISHAN PRATAP SINGH</span></div>
-      <nav class="links">
+      <a href="#home" class="brand">
+        <span class="brand-mark">KP</span>
+        <span>KRISHAN PRATAP SINGH</span>
+      </a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
+
+      <nav class="nav-links" id="navLinks">
         <a href="#about">About</a>
         <a href="#experience">Experience</a>
         <a href="#skills">Skills</a>
         <a href="#education">Education</a>
-        <a href="#contact" class="cta">Contact</a>
+        <a href="#contact" class="btn btn-primary btn-sm">Get in Touch</a>
       </nav>
     </div>
   </header>
 
   <main>
-    <section class="hero container" id="home">
-      <div>
-        <span class="tag">Sr.Technical Support Engineer • Kanpur • Designer</span>
-        <h1 class="headline">Resume or portfolio</h1>
-        <p class="sub">AI-driven Technical Support Specialist with 5+ years across GST software, IT operations, and automation. Expert at prompting on Ai, client training, and crafting modern web experiences.</p>
-        <div class="chips" style="margin-top:14px">
-          <span class="chip">Kanpur, Uttar Pradesh</span>
-          <span class="chip">📞 +91-7376252118</span>
-          <span class="chip">📧 krishhav333@gmail.com</span>
-          <a class="chip" href="https://krishanav3.github.io/myportfolio/" target="_blank" rel="noreferrer">🔗 www.yourwebsite.com</a>
-          <a class="chip" href="linkedin.com/in/krishan-pratap-singh-795191328">LinkedIn</a>
-        </div>
-        <div style="margin-top:18px;display:flex;gap:12px;flex-wrap:wrap">
-          <a class="cta" href="#experience">See Experience</a>
-          <a class="cta" href="Krishan-Pratap-Singh-Resume.pdf" download>Download Resume</a>
-        </div>
-      </div>
+    <!-- Hero -->
+    <section class="hero" id="home">
+      <div class="container">
+        <div class="hero-grid">
+          <div>
+            <div class="status-badge">
+              <span class="status-dot"></span>
+              Kanpur, UP • Available for Opportunities
+            </div>
+            <h1>Krishan Pratap Singh</h1>
+            <p class="role-subtitle">Senior Technical Support Specialist • AI Automation &amp; Web</p>
+            <p class="hero-desc">
+              Technical Support Specialist with 5+ years of experience across GST software ecosystems, IT operations, and workflow automation. Focused on AI-assisted operations, client training, and building clean, reliable web experiences.
+            </p>
 
-      <div class="avatar-wrap">
-        <div class="ring"></div>
-        <img class="avatar" src="https://raw.githubusercontent.com/krishanav3/myportfolio/refs/heads/main/Untitled%20design%20(1).png" alt="Krishan Pratap Singh portrait" />
+            <div class="meta-row">
+              <span class="meta-pill">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                Kanpur, Uttar Pradesh
+              </span>
+              <a class="meta-pill" href="tel:+917376252118">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                +91-7376252118
+              </a>
+              <a class="meta-pill" href="mailto:krishhav333@gmail.com">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                krishhav333@gmail.com
+              </a>
+              <a class="meta-pill" href="https://www.linkedin.com/in/krishan-pratap-singh-795191328" target="_blank" rel="noopener noreferrer">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+                LinkedIn
+              </a>
+            </div>
+
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#experience">View Experience</a>
+              <a class="btn btn-outline" href="Krishan-Pratap-Singh-Resume.pdf" download>
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                Download Resume
+              </a>
+            </div>
+          </div>
+
+          <div class="avatar-wrap">
+            <div class="avatar-glow"></div>
+            <img
+              class="avatar"
+              src="https://raw.githubusercontent.com/krishanav3/myportfolio/refs/heads/main/Untitled%20design%20(1).png"
+              alt="Portrait of Krishan Pratap Singh"
+            />
+          </div>
+        </div>
+
+        <div class="stats reveal">
+          <div class="stat-card">
+            <div class="stat-value">5+ Years</div>
+            <div class="stat-label">IT Operations &amp; Support</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-value">GST Suite</div>
+            <div class="stat-label">GSTR-1, 2B, 3B, 9 &amp; 9C</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-value">AI Workflows</div>
+            <div class="stat-label">Prompting &amp; Automation</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-value">Team Lead</div>
+            <div class="stat-label">Onboarding &amp; Client Training</div>
+          </div>
+        </div>
       </div>
     </section>
 
-    <section id="about">
-      <div class="container grid">
-        <div class="left"><h2>About</h2></div>
-        <div class="right card">
-          <p>I specialize in AI-augmented support, GST domain tooling, and front-end experiences. I love turning complex ops into smooth flows—whether it's debugging GST return logic, automating customer emails with AI, or designing a crisp website with subtle motion.</p>
+    <!-- About -->
+    <section class="block" id="about">
+      <div class="container section-grid">
+        <div>
+          <span class="section-kicker">01 / Profile</span>
+          <h2>About Me</h2>
+          <p class="section-lead">Bridging domain-heavy enterprise software with practical AI automation.</p>
+        </div>
+        <div class="card reveal">
+          <p>
+            I specialize in AI-augmented technical support, GST compliance tooling, and modern web interfaces. My focus is turning complex operational bottlenecks into reliable, repeatable workflows—whether that means troubleshooting intricate GST return logic, streamlining client communications with generative AI, managing IT infrastructure, or building responsive front-end tools.
+          </p>
         </div>
       </div>
     </section>
 
-    <section id="experience">
-      <div class="container grid">
-        <div class="left"><h2>Professional Experience</h2></div>
-        <div class="right timeline">
-          <div class="item">
-            <h3>Pinnacle Finserv Advisors Pvt. Ltd. — Technical Support & IT Operations</h3>
-            <small>Partner: Opticodes Technologies Pvt. Ltd. | Product: MyGSTCafe • Apr 2022 – Present</small>
-            <ul>
-              <li>Delivered technical support for MyGSTCafe (GSTR-1, 2B, 3B, CMP-08, 7, 9, 9C).</li>
-              <li>Analyzed issues with GST compliance context; escalated validated bugs to project portal.</li>
-              <li>Managed a support team; streamlined client emails with AI-assisted drafting.</li>
-              <li>Led demos & remote trainings via Teams, Zoom, Webex, and Google Meet.</li>
-              <li>Handled IT ops: Windows/Linux setup, LAN cabling, antivirus, backups, restore points, hardware inventory.</li>
-              <li>Supported renewals, pre-sales, and user onboarding.</li>
+    <!-- Experience -->
+    <section class="block" id="experience">
+      <div class="container section-grid">
+        <div>
+          <span class="section-kicker">02 / Career</span>
+          <h2>Experience</h2>
+          <p class="section-lead">Hands-on leadership across software support, compliance, and IT systems.</p>
+        </div>
+        <div class="timeline">
+          <article class="card timeline-item reveal">
+            <div class="exp-header">
+              <h3 class="exp-role">Technical Support &amp; IT Operations</h3>
+              <span class="exp-date">Apr 2022 – Present</span>
+            </div>
+            <div class="exp-org">Pinnacle Finserv Advisors Pvt. Ltd. • Partner: Opticodes Technologies Pvt. Ltd. (MyGSTCafe)</div>
+            <ul class="exp-list">
+              <li>Delivered end-to-end technical support for MyGSTCafe across GSTR-1, 2B, 3B, CMP-08, 7, 9, and 9C workflows.</li>
+              <li>Diagnosed compliance-critical software issues and escalated validated defect reports to the engineering portal.</li>
+              <li>Managed support team workflows and accelerated client email responses using AI-assisted drafting.</li>
+              <li>Conducted live product demos and remote client trainings via Microsoft Teams, Zoom, Webex, and Google Meet.</li>
+              <li>Administered internal IT operations including Windows/Linux provisioning, LAN cabling, antivirus, backups, restore points, and hardware inventory.</li>
+              <li>Supported account renewals, pre-sales technical queries, and new customer onboarding.</li>
+            </ul>
+          </article>
+
+          <article class="card timeline-item reveal">
+            <div class="exp-header">
+              <h3 class="exp-role">Computer Operator</h3>
+              <span class="exp-date">Apr 2017 – Dec 2018</span>
+            </div>
+            <div class="exp-org">The Kathak Academy</div>
+            <ul class="exp-list">
+              <li>Managed daily IT systems, maintained operational records, and supported administrative workflows.</li>
+            </ul>
+          </article>
+
+          <article class="card timeline-item reveal">
+            <div class="exp-header">
+              <h3 class="exp-role">Data Entry Operator</h3>
+              <span class="exp-date">Jul 2016 – Jan 2017</span>
+            </div>
+            <div class="exp-org">Police Mukhyalaya (NCRB Project, via E2E ITES Services Pvt. Ltd.)</div>
+            <ul class="exp-list">
+              <li>Executed high-volume, accuracy-critical data entry operations under strict government deadlines.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section class="block" id="skills">
+      <div class="container section-grid">
+        <div>
+          <span class="section-kicker">03 / Capabilities</span>
+          <h2>Technical Skills</h2>
+          <p class="section-lead">Core technologies, operational tools, and platforms I work with daily.</p>
+        </div>
+        <div class="skills-grid">
+          <div class="card reveal">
+            <h3>Support &amp; Domain Platforms</h3>
+            <div class="tag-list">
+              <span class="skill-tag">MyGSTCafe</span>
+              <span class="skill-tag">GST Filing Utilities</span>
+              <span class="skill-tag">AI Prompt Design</span>
+              <span class="skill-tag">Client Training</span>
+              <span class="skill-tag">Pre-Sales Demos</span>
+            </div>
+          </div>
+
+          <div class="card reveal">
+            <h3>Programming &amp; Scripting</h3>
+            <div class="tag-list">
+              <span class="skill-tag">Python</span>
+              <span class="skill-tag">JavaScript</span>
+              <span class="skill-tag">HTML5</span>
+              <span class="skill-tag">CSS3</span>
+              <span class="skill-tag">SQL</span>
+              <span class="skill-tag">PowerShell</span>
+              <span class="skill-tag">CMD</span>
+            </div>
+          </div>
+
+          <div class="card reveal">
+            <h3>IT Systems &amp; Infrastructure</h3>
+            <div class="tag-list">
+              <span class="skill-tag">Windows</span>
+              <span class="skill-tag">Linux</span>
+              <span class="skill-tag">LAN Networking</span>
+              <span class="skill-tag">VS Code</span>
+              <span class="skill-tag">Antivirus &amp; Security</span>
+              <span class="skill-tag">Backup &amp; Recovery</span>
+            </div>
+          </div>
+
+          <div class="card reveal">
+            <h3>Digital &amp; Productivity</h3>
+            <div class="tag-list">
+              <span class="skill-tag">OBS Studio</span>
+              <span class="skill-tag">Filmora</span>
+              <span class="skill-tag">Canva</span>
+              <span class="skill-tag">MS Office</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education -->
+    <section class="block" id="education">
+      <div class="container section-grid">
+        <div>
+          <span class="section-kicker">04 / Credentials</span>
+          <h2>Education &amp; Certifications</h2>
+          <p class="section-lead">Academic foundation and specialized technical training.</p>
+        </div>
+        <div class="edu-grid">
+          <div class="card reveal">
+            <h3>Academic Education</h3>
+            <ul class="edu-list">
+              <li>
+                <strong>Bachelor of Arts (B.A.) — 2015</strong>
+                <span>North Orissa University of Agriculture &amp; Technology</span>
+              </li>
+              <li>
+                <strong>Intermediate</strong>
+                <span>Adarsh Shishu Shiksha Mandir Sr. Sec. School</span>
+              </li>
+              <li>
+                <strong>High School</strong>
+                <span>New Public Inter College</span>
+              </li>
             </ul>
           </div>
-          <div class="item">
-            <h3>The Kathak Academy — Computer Operator</h3>
-            <small>Apr 2017 – Dec 2018</small>
-            <ul><li>Operated IT systems, maintained data, and supported daily office operations.</li></ul>
-          </div>
-          <div class="item">
-            <h3>Police Mukhyalaya (NCRB Project, via E2E ITES Services Pvt. Ltd.) — Data Entry Operator</h3>
-            <small>Jul 2016 – Jan 2017</small>
-            <ul><li>Executed high-volume data entry with accuracy under tight timelines.</li></ul>
-          </div>
-        </div>
-      </div>
-    </section>
 
-    <section id="skills">
-      <div class="container grid">
-        <div class="left"><h2>Technical Skills</h2></div>
-        <div class="right split">
-          <div class="card">
-            <h3>Support & Platforms</h3>
-            <p>MyGSTCafe • GST filing utilities • AI-based communication • Client training</p>
-            <h3 style="margin-top:10px">Digital & Creation</h3>
-            <p>OBS Studio • Filmora • Canva • MS-Office</p>
-          </div>
-          <div class="card">
-            <h3>IT Systems</h3>
-            <p>Windows • Linux • Networking • VS Code • Antivirus • Backup & Recovery</p>
-            <h3 style="margin-top:10px">Programming & Scripting</h3>
-            <p>HTML • CSS • JavaScript • Python • SQL • PowerShell • CMD</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section id="education">
-      <div class="container grid">
-        <div class="left"><h2>Education & Certifications</h2></div>
-        <div class="right split">
-          <div class="card">
-            <ul>
-              <li>High School — New Public Inter College</li>
-              <li>Intermediate — Adarsh Shishu Shiksha Mandir Sr. Sec School</li>
-              <li>B.A (2015) — North Orissa University Of Agriculture & Technology</li>
+          <div class="card reveal">
+            <h3>Technical Certification</h3>
+            <ul class="edu-list">
+              <li>
+                <strong>JCHNE Cloud v2</strong>
+                <span>Jetking Kanpur — Hardware, Networking &amp; Cloud Security</span>
+              </li>
             </ul>
           </div>
-          <div class="card"><ul><li>Jetking Kanpur — JCHNE Cloud v2 (Hardware, Networking & Cloud Security)</li></ul></div>
         </div>
       </div>
     </section>
 
-    <section id="contact">
-      <div class="container grid">
-        <div class="left"><h2>Interests & Contact</h2></div>
-        <div class="right card">
-          <p><strong>Interests:</strong> AI tools & automation, technical writing (Scribble Hub / Royal Road), singing, and continuous tech learning.</p>
-          <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:10px">
-            <a class="cta" href="mailto:krishhav333@gmail.com">Email Me</a>
-            <a class="cta" href="https://www.yourwebsite.com" target="_blank" rel="noreferrer">Visit Website</a>
+    <!-- Contact -->
+    <section class="block" id="contact">
+      <div class="container section-grid">
+        <div>
+          <span class="section-kicker">05 / Connect</span>
+          <h2>Contact &amp; Interests</h2>
+          <p class="section-lead">Open to technical support leadership, AI automation, and web projects.</p>
+        </div>
+        <div class="card contact-card reveal">
+          <p>
+            <strong>Interests:</strong> AI tools &amp; workflow automation, technical writing (Scribble Hub / Royal Road), singing, and continuous learning in software engineering.
+          </p>
+          <div class="contact-actions">
+            <a class="btn btn-primary" href="mailto:krishhav333@gmail.com">Email Me</a>
+            <button class="btn btn-outline" id="copyEmailBtn" type="button">Copy Email</button>
+            <a class="btn btn-outline" href="https://www.linkedin.com/in/krishan-pratap-singh-795191328" target="_blank" rel="noopener noreferrer">LinkedIn Profile</a>
+            <a class="btn btn-outline" href="https://krishanav3.github.io/myportfolio/" target="_blank" rel="noopener noreferrer">Live Portfolio</a>
+            <span class="copy-feedback" id="copyFeedback">Copied!</span>
           </div>
         </div>
       </div>
     </section>
   </main>
 
-  <footer>© <span id="year"></span> Krishan Pratap Singh • Technical Support Specialist & Generative AI Prompt Designer</footer>
+  <footer>
+    <div class="container footer-inner">
+      <span>&copy; <span id="year"></span> Krishan Pratap Singh. All rights reserved.</span>
+      <span>Technical Support Specialist &amp; Generative AI Prompt Designer</span>
+    </div>
+  </footer>
 
   <script>
+    // Dynamic year
     document.getElementById('year').textContent = new Date().getFullYear();
 
-    const reveal = () => {
-      const els = document.querySelectorAll('.card, .item, .avatar, .headline');
-      const io = new IntersectionObserver((entries)=>{
-        entries.forEach(e=>{
-          if(e.isIntersecting){
-            e.target.animate([
-              {opacity:0, transform:'translateY(12px)'},
-              {opacity:1, transform:'translateY(0)'}
-            ],{duration:600, easing:'ease-out', fill:'forwards'});
-            io.unobserve(e.target);
-          }
-        })
-      },{threshold:.12});
-      els.forEach(el=>io.observe(el));
-    };
-    reveal();
+    // Mobile navigation toggle
+    const menuToggle = document.getElementById('menuToggle');
+    const navLinks = document.getElementById('navLinks');
+    menuToggle.addEventListener('click', () => {
+      const isOpen = navLinks.classList.toggle('open');
+      menuToggle.setAttribute('aria-expanded', String(isOpen));
+    });
+    navLinks.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => {
+        navLinks.classList.remove('open');
+        menuToggle.setAttribute('aria-expanded', 'false');
+      });
+    });
 
-    const petalCount = 24;
-    const vw = () => Math.max(document.documentElement.clientWidth, window.innerWidth || 0);
-    function makePetal(){
-      const p = document.createElement('span');
-      p.className = 'petal';
-      const startX = Math.random()*vw();
-      const duration = 9000 + Math.random()*6000;
-      const delay = Math.random()*-8000;
-      p.style.left = startX + 'px';
-      p.style.animation = `fall ${duration}ms linear ${delay}ms infinite`;
-      p.animate([
-        { transform: `translate(0,-40px) rotate(0deg)` },
-        { transform: `translate(${(Math.random()*80-40)}px, 100vh) rotate(${Math.random()*720-360}deg)` }
-      ], { duration, iterations: Infinity, easing:'linear', delay });
-      document.body.appendChild(p);
-    }
-    for(let i=0;i<petalCount;i++) makePetal();
+    // Copy email helper
+    const copyBtn = document.getElementById('copyEmailBtn');
+    const copyFeedback = document.getElementById('copyFeedback');
+    copyBtn.addEventListener('click', async () => {
+      try {
+        await navigator.clipboard.writeText('krishhav333@gmail.com');
+        copyFeedback.classList.add('show');
+        setTimeout(() => copyFeedback.classList.remove('show'), 2000);
+      } catch {
+        window.location.href = 'mailto:krishhav333@gmail.com';
+      }
+    });
 
-    const mq = window.matchMedia('(prefers-reduced-motion: reduce)');
-    if(mq.matches){ document.querySelectorAll('.petal').forEach(p=>p.remove()); }
+    // Smooth scroll reveal
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12 });
+
+    document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
   </script>
 </body>
 </html>
